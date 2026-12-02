@@ -1,0 +1,21 @@
+{
+  "name": "lit-banca-components",
+  "version": "1.0.0",
+  "description": "Componentes web reutilizables con Lit para una banca digital: deep links con datos precargados, asistente virtual y manejo de errores de API.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lit": "3.2.1"
+  },
+  "devDependencies": {
+    "happy-dom": "15.11.7",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  }
+}

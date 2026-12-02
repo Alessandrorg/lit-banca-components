@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Banca Lit</title>
+    <style>
+      :root {
+        --bk-bg: #f4f6fa;
+        --bk-surface: #ffffff;
+        --bk-text: #14213d;
+        --bk-muted: #5c677d;
+        --bk-border: #dde3ec;
+        --bk-primary: #0b5cad;
+        --bk-primary-text: #ffffff;
+        --bk-positive: #11845b;
+        --bk-negative: #c0392b;
+        --bk-radius: 12px;
+        --bk-font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bk-bg: #0f1522;
+          --bk-surface: #182133;
+          --bk-text: #e8edf6;
+          --bk-muted: #9aa6bb;
+          --bk-border: #2a3550;
+          --bk-primary: #4c9bf0;
+          --bk-primary-text: #0f1522;
+          --bk-positive: #3fcf8e;
+          --bk-negative: #ff7b6b;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bk-bg);
+        color: var(--bk-text);
+        font-family: var(--bk-font);
+      }
+    </style>
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <banca-app></banca-app>
+  </body>
+</html>
